@@ -1,4 +1,4 @@
-# Credit Card Fraud Detection with Explainable AI
+# Credit Card Fraud Detection with explanation 
 
 A machine learning project to detect fraudulent credit card transactions using **XGBoost** and **Random Forest**.  
 Includes SMOTE for class imbalance handling and SHAP for model explainability.
